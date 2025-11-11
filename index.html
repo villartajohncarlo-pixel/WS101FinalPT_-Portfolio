@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home - John Carlo Villarta</title>
+  <style>
+    /* GLOBAL STYLE */
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: "Poppins", Arial, sans-serif;
+      color: #f4f4f4;
+      background: url('img/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvdjEwMTYtYy0wOF8xLWtzaDZtemEzLmpwZw.webp')
+        no-repeat center center fixed;
+      background-size: cover;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    /* HEADER */
+    header {
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 60px;
+      box-sizing: border-box;
+      background: rgba(0, 0, 0, 0.3);
+      backdrop-filter: blur(6px);
+      position: fixed;
+      top: 0;
+      left: 0;
+      z-index: 10;
+    }
+
+    .logo {
+      font-weight: 700;
+      font-size: 24px;
+      color: #fff;
+      letter-spacing: 1px;
+    }
+
+    .navbar a {
+      color: #fff;
+      text-decoration: none;
+      margin-left: 25px;
+      font-size: 16px;
+      transition: color 0.3s ease;
+    }
+
+    .navbar a:hover,
+    .navbar a.active {
+      color: #f9f9f9;
+    }
+
+    /* MAIN SECTION */
+    main {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 140px 80px 60px;
+      width: 100%;
+      max-width: 1300px;
+      box-sizing: border-box;
+    }
+
+    .intro-text {
+      max-width: 50%;
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(4px);
+      border-radius: 18px;
+      padding: 40px;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+      animation: fadeInLeft 1s ease-in-out;
+    }
+
+    .intro-text h2 {
+      color: #66ccff;
+      font-size: 2rem;
+      margin-bottom: 10px;
+    }
+
+    .intro-text p {
+      font-size: 1.1rem;
+      line-height: 1.7;
+      color: #eaeaea;
+    }
+
+    .intro-text strong {
+      color: #88ddff;
+    }
+
+    .profile-pic {
+      width: 350px;
+      height: 350px;
+      border-radius: 50%;
+      border: 4px solid #66ccff;
+      object-fit: cover;
+      box-shadow: 0 0 25px rgba(102, 204, 255, 0.6);
+      animation: fadeInRight 1s ease-in-out;
+    }
+
+    footer {
+      background: rgba(0, 0, 0, 0.6);
+      text-align: center;
+      padding: 15px 0;
+      font-size: 0.9rem;
+      width: 100%;
+    }
+
+    footer a {
+      color: #66ccff;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    @keyframes fadeInLeft {
+      from { opacity: 0; transform: translateX(-40px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+
+    @keyframes fadeInRight {
+      from { opacity: 0; transform: translateX(40px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+
+    @media (max-width: 1100px) {
+      header {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+        padding: 15px 20px;
+      }
+      .navbar {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+    }
+
+    @media (max-width: 900px) {
+      main {
+        flex-direction: column;
+        text-align: center;
+        padding: 150px 20px 60px;
+      }
+
+      .intro-text {
+        max-width: 100%;
+        margin-bottom: 30px;
+      }
+
+      .profile-pic {
+        width: 250px;
+        height: 250px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">Portfolio</div>
+    <nav class="navbar">
+      <a href="index.html" class="active">Home</a>
+      <a href="about.html">About</a>
+      <a href="favorites.html">Favorites</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <img src="img.4/506490116_1449391739583880_3842282735611512137_n.jpg" alt="Profile Photo" class="profile-pic">
+    <div class="intro-text">
+      <h2>Hi, I'm John Carlo C. Villarta</h2>
+      <p><strong>Information Technology Student</strong><br>Holy Name University</p>
+      <p>
+        Welcome to my portfolio! I’m an IT student who loves exploring technology and 
+        finding creative ways to solve problems. Besides tech, I also enjoy drawing and 
+        expressing my creativity on paper. 
+      </p>
+    </div>  
+  </main>
+</body>
+</html>

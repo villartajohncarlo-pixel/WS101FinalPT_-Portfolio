@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Favorites Gallery</title>
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: "Poppins", Arial, sans-serif;
+      color: #f4f4f4;
+      background: url('img/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvdjEwMTYtYy0wOF8xLWtzaDZtemEzLmpwZw.webp')
+        no-repeat center center fixed;
+      background-size: cover;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      opacity: 0;
+      transition: opacity 1s ease; 
+    }
+
+    header {
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 60px;
+      box-sizing: border-box;
+      background: rgba(0, 0, 0, 0.3);
+      backdrop-filter: blur(6px);
+      position: fixed;
+      top: 0;
+      left: 0;
+      z-index: 10;
+    }
+
+    .logo {
+      font-size: 24px;
+      font-weight: 700;
+      color: #fff;
+      letter-spacing: 1px;
+    }
+
+    .navbar a {
+      color: #fff;
+      text-decoration: none;
+      margin-left: 25px;
+      font-size: 16px;
+      transition: color 0.3s ease;
+    }
+
+    .navbar a:hover,
+    .navbar a.active {
+      color: #f9f9f9;
+    }
+
+    h1 {
+      margin-top: 120px;
+      color: #fff;
+      text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.5);
+    }
+
+    .buttons {
+      margin-top: 20px;
+      text-align: center;
+    }
+
+    button {
+      background: #007bff;
+      color: white;
+      border: none;
+      padding: 12px 24px;
+      font-size: 16px;
+      border-radius: 8px;
+      cursor: pointer;
+      margin: 8px;
+      transition: background 0.3s, transform 0.3s;
+    }
+
+    button:hover {
+      background: #0056b3;
+      transform: scale(1.05);
+    }
+
+    
+    .favorites {
+      display: none;
+      margin-top: 30px;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+      max-width: 1200px;
+      opacity: 0;
+      transition: opacity 0.7s ease; 
+    }
+
+    .favorites.active {
+      display: flex;
+      opacity: 1;
+    }
+
+    .card {
+      background: rgb(206, 205, 210);
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+      width: 200px;
+      text-align: center;
+      transition: transform 0.3s ease;
+      overflow: hidden;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+    }
+
+    .card img {
+      width: 100%;
+      height: 280px;
+      object-fit: cover;
+    }
+
+    .card h3 {
+      margin: 10px 0;
+      color: #007bff;
+      font-size: 16px;
+      padding: 0 5px;
+    }
+
+    .category-title {
+      width: 100%;
+      text-align: center;
+      font-size: 28px;
+      color: #007bff;
+      margin-bottom: 20px;
+      text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+    }
+
+    .content-wrapper {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 100%;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="logo">Portfolio</div>
+    <nav class="navbar">
+      <a href="index.html" class="active">Home</a>
+      <a href="about.html">About</a>
+      <a href="favorites.html">Favorites</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <h1>My Favorites</h1>
+
+  <div class="buttons">
+    <button onclick="showSection('movies')">Movies</button>
+    <button onclick="showSection('anime')">Anime</button>
+    <button onclick="showSection('music')">Music Artists</button>
+  </div>
+
+  <div class="content-wrapper">
+    <div class="favorites active" id="movies">
+      <h2 class="category-title">Favorite Movies</h2>
+      <div class="card"><img src="img/img.2/unnamed (1).png"><h3>Inception</h3></div>
+      <div class="card"><img src="img/img.2/55462afc-41ad-4322-ad46-1caca29fcc36.jpg"><h3>Spider-Man: No Way Home</h3></div>
+      <div class="card"><img src="img/img.2/download.jpg"><h3>Joker</h3></div>
+      <div class="card"><img src="img/img.2/unnamed.jpg"><h3>Geostorm</h3></div>
+      <div class="card"><img src="img/img.2/unnamed.png"><h3>Interstellar</h3></div>
+    </div>
+
+    <div class="favorites" id="anime">
+      <h2 class="category-title">Favorite Anime</h2>
+      <div class="card"><img src="https://cdn.myanimelist.net/images/anime/6/73245.jpg"><h3>One Piece</h3></div>
+      <div class="card"><img src="img.3/download (1).jpg"><h3>Black Clover</h3></div>
+      <div class="card"><img src="img.3/gachiakuta.jpg"><h3>Gachiakuta</h3></div>
+      <div class="card"><img src="img.3/1 punch man.jpg"><h3>One Punch Man</h3></div>
+      <div class="card"><img src="img.3/naruto.jpg"><h3>Naruto</h3></div>
+      <div class="card"><img src="img.3/bleach.jpg"><h3>Bleach</h3></div>
+      <div class="card"><img src="img.3/d z.jpg"><h3>Dragon Ball Z</h3></div>
+      <div class="card"><img src="img.3/AOT.jpg"><h3>Attack on Titan</h3></div>
+      <div class="card"><img src="img.3/HxH.jpg"><h3>Hunter x Hunter</h3></div>
+      <div class="card"><img src="img.3/Vinland saga.jpg"><h3>Vinland Saga</h3></div>
+      <div class="card"><img src="img.3/Re zero.jpg"><h3>Re:Zero - Starting Life in Another World</h3></div>
+      <div class="card"><img src="img.3/Kaiju 8.jpg"><h3>Kaiju No. 8</h3></div>
+    </div>
+
+    <div class="favorites" id="music">
+      <h2 class="category-title">Favorite Music Artists</h2>
+      <div class="card"><img src="img.4/Radiohead.jpg"><h3>Radiohead</h3></div>
+      <div class="card"><img src="img.4/1975.jpg"><h3>The 1975</h3></div>
+      <div class="card"><img src="img.4/1D.jpg"><h3>One Direction</h3></div>
+      <div class="card"><img src="img.4/Daniel Caesar.jpg"><h3>Daniel Caesar</h3></div>
+      <div class="card"><img src="img.4/Frank ocean.jpg"><h3>Frank Ocean</h3></div>
+    </div>
+  </div>
+
+  <script>
+    
+    window.addEventListener("load", () => {
+      document.body.style.opacity = "1";
+    });
+
+    
+    function showSection(sectionId) {
+      const sections = document.querySelectorAll(".favorites");
+      sections.forEach(section => {
+        if (section.classList.contains("active")) {
+          section.style.opacity = "0";
+          setTimeout(() => {
+            section.classList.remove("active");
+            const nextSection = document.getElementById(sectionId);
+            nextSection.classList.add("active");
+            setTimeout(() => {
+              nextSection.style.opacity = "1";
+            }, 50);
+          }, 400);
+        }
+      });
+    }
+  </script>
+</body>
+</html>

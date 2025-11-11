@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Project 5 - Drawing</title>
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: "Poppins", Arial, sans-serif;
+      color: #f5f5f5;
+      background: url('img/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvdjEwMTYtYy0wOF8xLWtzaDZtemEzLmpwZw.webp')
+        no-repeat center center fixed;
+      background-size: cover;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      background: rgba(0, 0, 0, 0.3);
+      backdrop-filter: blur(12px);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 30px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+      position: relative;
+    }
+
+    .logo {
+      color: #66ccff;
+      font-size: 1.5rem;
+      font-weight: 700;
+    }
+
+    nav.navbar {
+      display: flex;
+      gap: 20px;
+    }
+
+    nav.navbar a {
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 600;
+      transition: color 0.3s ease;
+    }
+
+    nav.navbar a:hover {
+      color: #66ccff;
+    }
+
+    .top-back {
+      padding: 15px 30px;
+    }
+
+    .back-button {
+      display: inline-block;
+      padding: 10px 20px;
+      background-color: rgba(102, 204, 255, 0.8);
+      color: #000;
+      border-radius: 12px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: all 0.3s ease;
+    }
+
+    .back-button:hover {
+      background-color: rgba(136, 221, 255, 1);
+      transform: scale(1.05);
+    }
+
+    main {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 60px 20px 40px;
+    }
+
+    .project-container {
+      background: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(12px);
+      padding: 60px 30px;
+      border-radius: 20px;
+      max-width: 1200px;
+      width: 100%;
+      text-align: center;
+      box-shadow: 0 12px 35px rgba(0, 0, 0, 0.5);
+      animation: fadeIn 1s ease-in-out;
+    }
+
+    .project-container h2 {
+      color: #66ccff;
+      font-size: 36px;
+      margin-bottom: 20px;
+    }
+
+    .project-container p {
+      font-size: 18px;
+      line-height: 1.8;
+      color: #e0e0e0;
+      margin-bottom: 40px;
+    }
+
+    .image-row {
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+      flex-wrap: wrap;
+      margin-bottom: 40px;
+    }
+
+    .image-row img {
+      width: 350px;
+      height: 400px;
+      border-radius: 12px;
+      border: 2px solid rgba(102, 204, 255, 0.4);
+      box-shadow: 0 0 20px rgba(102, 204, 255, 0.3);
+      object-fit: cover;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .image-row img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 25px rgba(102, 204, 255, 0.6);
+    }
+
+    footer {
+      background: rgba(0, 0, 0, 0.3);
+      backdrop-filter: blur(8px);
+      text-align: center;
+      padding: 15px;
+      font-size: 14px;
+      color: #f4f4f4;
+    }
+
+    footer a {
+      color: #66ccff;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(15px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @media (max-width: 768px) {
+      .image-row img {
+        width: 90%;
+        height: auto;
+      }
+
+      .back-button {
+        bottom: -35px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="top-back">
+    <a href="projects.html" class="back-button">⬅ Back</a>
+  </div>
+
+  <main>
+    <div class="project-container">
+      <h2>Creative Drawing</h2>
+      <p>
+        This project showcases my drawings, which are inspired by various sources, including personal experiences and imaginative concepts.
+        I used a variety of tools to explore different artistic styles and techniques. Drawing has always been a passion of mine,
+        and through this project, I aimed to express creativity, emotions, and visual storytelling. Each piece reflects the development of my artistic skills and my journey as an artist.
+      </p>
+
+      <div class="image-row">
+        <img src="img/334888214_1326733361206268_8378318105115548249_n.png" alt="">
+        <img src="img/334971046_1375775409910666_2107804535263399032_n.png">
+        <img src="img/334973225_1230821847523135_8485326016180237094_n.png">
+      </div>
+    </div>
+  </main>
+</body>
+</html>

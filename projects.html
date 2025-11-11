@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects - John Carlo Villarta</title>
+  <style>
+
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", Arial, sans-serif;
+    color: #f4f4f4;
+    background: url('img/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvdjEwMTYtYy0wOF8xLWtzaDZtemEzLmpwZw.webp')
+      no-repeat center center fixed;
+    background-size: cover;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: background 0.5s ease;
+  }
+
+  header {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    box-sizing: border-box;
+    background: rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(6px);
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 10;
+    transition: background 0.3s ease, padding 0.3s ease;
+  }
+
+  .logo {
+    font-weight: 700;
+    font-size: 24px;
+    color: #fff;
+    letter-spacing: 1px;
+    transition: color 0.3s ease;
+  }
+
+  .navbar a {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 16px;
+    transition: color 0.3s ease;
+  }
+
+  .navbar a:hover,
+  .navbar a.active {
+    color: #f9f9f9;
+  }
+
+  
+  main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 140px 80px 60px;
+    width: 100%;
+    max-width: 1300px;
+    box-sizing: border-box;
+    transition: padding 0.3s ease;
+  }
+
+  h1 {
+    color: #66ccff;
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    transition: color 0.3s ease;
+  }
+
+  p.intro {
+    font-size: 1.1rem;
+    line-height: 1.7;
+    color: #eaeaea;
+    max-width: 800px;
+    margin-bottom: 40px;
+    transition: color 0.3s ease;
+  }
+
+
+  .project-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    width: 100%;
+    max-width: 1100px;
+    transition: gap 0.3s ease;
+  }
+
+  .project-item {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(4px);
+    border-radius: 18px;
+    padding: 30px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+    text-decoration: none;
+    color: #f4f4f4;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease, color 0.3s ease; /* smooth hover */
+  }
+
+  .project-item:hover {
+    transform: translateY(-8px);
+    background: rgba(102, 204, 255, 0.1);
+    box-shadow: 0 0 25px rgba(102, 204, 255, 0.5);
+  }
+
+  .project-item h2 {
+    color: #66ccff;
+    margin-bottom: 10px;
+    font-size: 1.3rem;
+    transition: color 0.3s ease;
+  }
+
+  .project-item p {
+    color: #eaeaea;
+    font-size: 1rem;
+    transition: color 0.3s ease;
+  }
+
+  
+  footer {
+    background: rgba(0, 0, 0, 0.6);
+    text-align: center;
+    padding: 15px 0;
+    font-size: 0.9rem;
+    width: 100%;
+    transition: background 0.3s ease, color 0.3s ease;
+  }
+
+  footer a {
+    color: #66ccff;
+    text-decoration: none;
+    transition: color 0.3s ease;
+  }
+
+  footer a:hover {
+    text-decoration: underline;
+  }
+
+ 
+  @media (max-width: 1100px) {
+    header {
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+      padding: 15px 20px;
+    }
+    .navbar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+  }
+
+  @media (max-width: 900px) {
+    main {
+      padding: 150px 20px 60px;
+    }
+    .project-list {
+      gap: 20px;
+    }
+  }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">Portfolio</div>
+    <nav class="navbar">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="favorites.html">Favorites</a>
+      <a href="projects.html" class="active">Projects</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>My Projects</h1>
+    <p class="intro">Explore my recent work and creative projects.</p>
+
+    <section class="project-list">
+      <a href="project1.html" class="project-item">
+        <h2>Immersion</h2>
+        <p>CCTV Installation & Testing</p>
+      </a>
+
+      <a href="project2.html" class="project-item">
+        <h2>Immersion</h2>
+        <p>Troubleshooting</p>
+      </a>
+
+      <a href="project3.html" class="project-item">
+        <h2>Immersion</h2>
+        <p>Soldering Iron</p>
+      </a>
+
+      <a href="project4.html" class="project-item">
+        <h2>Presentation HCI 101</h2>
+        <p>Creative Figma PT</p>
+      </a>
+
+      <a href="project5.html" class="project-item">
+        <h2>Illustration</h2>
+        <p>Creative Drawing</p>
+      </a>
+
+      <a href="project6.html" class="project-item">
+        <h2>Event </h2>
+        <p>Exhibit Animators</p>
+      </a>
+
+      <a href="project7.html" class="project-item">
+        <h2>Event</h2>
+        <p>Sticker Design</p>
+      </a>
+
+      <a href="project8.html" class="project-item">
+        <h2>Adobe Photoshop</h2>
+        <p>Past Work</p>
+      </a>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2025 John Carlo Villarta. All rights reserved.
+  </footer>
+</body>
+</html>
