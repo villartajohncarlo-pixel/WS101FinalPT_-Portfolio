@@ -24,6 +24,7 @@
       justify-content: center;
       align-items: center;
       padding: 60px 20px 40px;
+      flex-direction: column;
     }
 
     .contact-container {
@@ -105,7 +106,6 @@
       transform: scale(1.05);
     }
 
-  
     .social-icons {
       margin-top: 30px;
       display: flex;
@@ -114,24 +114,67 @@
     }
 
     .social-icons a {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 50px;
-  height: 50px;
-  background: rgba(255, 255, 255, 0.1);
-  border-radius: 50%;
-  color: #66ccff;
-  font-size: 24px;
-  margin: 0 10px;
-  transition: all 0.3s ease;
-  text-decoration: none;
-  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
- }
- .social-icons a:hover {
-  background: rgba(102, 204, 255, 0.3);
-  transform: scale(1.1);
- }
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 50px;
+      height: 50px;
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 50%;
+      color: #66ccff;
+      font-size: 24px;
+      margin: 0 10px;
+      transition: all 0.3s ease;
+      text-decoration: none;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    }
+    .social-icons a:hover {
+      background: rgba(102, 204, 255, 0.3);
+      transform: scale(1.1);
+    }
+
+    #success-section {
+      display: none;
+      background: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(12px);
+      padding: 50px;
+      border-radius: 20px;
+      max-width: 600px;
+      width: 100%;
+      text-align: center;
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+      animation: fadeIn 1s ease-in-out;
+      color: #f5f5f5;
+    }
+
+    #success-section h1 {
+      color: #66ccff;
+      font-size: 28px;
+      margin-bottom: 15px;
+      text-shadow: 0 0 10px rgba(102, 204, 255, 0.5);
+    }
+
+    #success-section p {
+      font-size: 16px;
+      margin-bottom: 30px;
+      color: #e0e0e0;
+    }
+
+    #success-section a {
+      display: inline-block;
+      text-decoration: none;
+      background-color: rgba(102,204,255,0.9);
+      color: #000;
+      padding: 14px 28px;
+      border-radius: 12px;
+      font-weight: 600;
+      transition: all 0.3s ease;
+    }
+
+    #success-section a:hover {
+      background-color: rgba(136, 221, 255, 1);
+      transform: scale(1.05);
+    }
 
     @keyframes fadeIn {
       from { opacity: 0; transform: translateY(15px); }
@@ -139,10 +182,10 @@
     }
 
     @media (max-width: 600px) {
-      .contact-container {
+      .contact-container, #success-section {
         padding: 30px;
       }
-      .contact-container h2 {
+      .contact-container h2, #success-section h1 {
         font-size: 22px;
       }
       button {
@@ -151,22 +194,24 @@
     }
   </style>
 
-
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+  />
   <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
-
 </head>
 <body>
   <main>
-    <div class="contact-container">
+    <div class="contact-container" id="contact-container">
       <h2>Let's chat.</h2>
       <p>Have questions or want to connect? Fill out the form below:</p>
 
-      <form id="contact-form" action="contact-success.html" method="POST">
+      <form id="contact-form" method="POST">
         <label for="name">Your Name</label>
-        <input type="text" id="name" name="name" required>
+        <input type="text" id="name" name="name" required />
 
         <label for="email">Your Email</label>
-        <input type="email" id="email" name="email" required>
+        <input type="email" id="email" name="email" required />
 
         <label for="message">Your Message</label>
         <textarea id="message" name="message" required></textarea>
@@ -174,28 +219,40 @@
         <button type="submit">Send Message</button>
       </form>
 
-      <link
-  rel="stylesheet"
-  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
-/>
+      <div class="social-icons">
+        <a href="https://www.facebook.com/JcVillarta16/" target="_blank" title="Facebook">
+          <i class="fab fa-facebook-f"></i>
+        </a>
+        <a href="https://www.tiktok.com/@itzyaboicarlo_" target="_blank" title="TikTok">
+          <i class="fab fa-tiktok"></i>
+        </a>
+        <a href="https://mail.google.com/mail/u/0/#inbox" target="_blank" title="Gmail">
+          <i class="fas fa-envelope"></i>
+        </a>
+        <a href="https://github.com/settings/profile" target="_blank" title="GitHub">
+          <i class="fab fa-github"></i>
+        </a>
+      </div>
+    </div>
 
-<div class="social-icons">
-  <a href="https://www.facebook.com/JcVillarta16/" target="_blank" title="Facebook">
-    <i class="fab fa-facebook-f"></i>
-  </a>
-  <a href="https://www.tiktok.com/@itzyaboicarlo_" target="_blank" title="TikTok">
-    <i class="fab fa-tiktok"></i>
-  </a>
-  <a href="https://mail.google.com/mail/u/0/#inbox" target="_blank" title="Gmail">
-    <i class="fas fa-envelope"></i>
-  </a>
-  <a href="https://github.com/settings/profile" target="_blank" title="GitHub">
-    <i class="fab fa-github"></i>
-  </a>
-</div>
-
-      
+    <div class="success-container" id="success-section">
+      <h1>Thank You!</h1>
+      <p>Your message has been successfully sent.<br />I’ll get back to you as soon as possible.</p>
+      <a href="index.html">Return to Home</a>
     </div>
   </main>
+
+  <script>
+    const form = document.getElementById('contact-form');
+    const contactContainer = document.getElementById('contact-container');
+    const successSection = document.getElementById('success-section');
+
+    form.addEventListener('submit', function (e) {
+      e.preventDefault(); // Prevent page reload on submit
+      contactContainer.style.display = 'none'; // Hide form container
+      successSection.style.display = 'block'; // Show thank you message
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  </script>
 </body>
 </html>
